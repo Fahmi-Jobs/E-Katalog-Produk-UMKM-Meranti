@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="E-Katalog produk unggulan UMKM Kabupaten Kepulauan Meranti.">
+  <meta name="theme-color" content="#174c3b">
+  <title>E-Katalog UMKM Kepulauan Meranti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#beranda"><span class="brand-mark">M</span><span><b>MERANTI</b><small>ETALASE UMKM</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+  <nav id="mainNav"><a href="#beranda">Beranda</a><a href="#katalog">Katalog</a><a href="#tentang">Tentang</a><a class="nav-cta" href="#kontak">Hubungi Kami</a></nav>
+</header>
+<main>
+  <section class="hero" id="beranda">
+    <div class="hero-copy"><span class="eyebrow">KEKAYAAN LOKAL • KARYA TERBAIK</span><h1>Dari Meranti,<br><em>untuk Indonesia.</em></h1><p>Temukan produk unggulan UMKM Kepulauan Meranti. Dukung usaha lokal, kenali keunikan produk daerah, dan bawa pulang cita rasa serta karya terbaik dari tanah Melayu.</p><a class="button button-light" href="#katalog">Jelajahi Produk <span>↗</span></a><div class="hero-note"><span class="dot"></span> Bangga menggunakan produk lokal</div></div>
+    <div class="hero-art"><div class="hero-circle"></div><div class="hero-label">POTENSI LOKAL<br><b>KEPULAUAN MERANTI</b></div><div class="hero-product">🌾</div><div class="floating-tag">Kualitas pilihan<br><b>Karya UMKM</b></div></div>
+  </section>
+  <section class="intro-strip"><div><strong>Kenali potensi daerah</strong><span>Produk pilihan dari pelaku UMKM Kepulauan Meranti.</span></div><div class="strip-symbol">✳</div><div><strong>Dukung ekonomi lokal</strong><span>Setiap pembelian ikut menggerakkan usaha masyarakat.</span></div></section>
+  <section class="catalog section" id="katalog">
+    <div class="section-heading"><div><span class="eyebrow dark">PILIHAN PRODUK LOKAL</span><h2>Jelajahi katalog</h2><p>Temukan produk yang sesuai dengan kebutuhan Anda.</p></div><span class="result-count" id="resultCount">0 produk</span></div>
+    <div class="toolbar"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari nama produk atau UMKM..."></label><div class="filters" id="categoryFilters"><button class="filter active" data-category="Semua">Semua</button><button class="filter" data-category="Olahan Sagu">Olahan Sagu</button><button class="filter" data-category="Makanan & Minuman">Makanan & Minuman</button><button class="filter" data-category="Hasil Perikanan">Hasil Perikanan</button><button class="filter" data-category="Kerajinan">Kerajinan</button></div></div>
+    <div class="product-grid" id="productGrid"></div>
+    <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Produk belum ditemukan</h3><p>Coba kata kunci atau kategori lainnya.</p></div>
+    <p class="demo-note">Catatan: produk yang tampil saat ini merupakan contoh awal. Ganti dengan data, foto, harga, dan kontak UMKM yang telah diverifikasi.</p>
+  </section>
+  <section class="about section" id="tentang"><div class="about-art"><div class="about-orbit">MERANTI</div><div class="about-emoji">🌿</div></div><div class="about-copy"><span class="eyebrow dark">TENTANG E-KATALOG</span><h2>Satu etalase,<br><em>banyak potensi.</em></h2><p>E-Katalog UMKM Kepulauan Meranti merupakan media informasi dan promosi digital untuk memperkenalkan produk lokal kepada masyarakat yang lebih luas. Melalui katalog ini, calon pembeli dapat mengenal produk dan menghubungi pelaku usaha secara langsung.</p><div class="about-points"><div><b>01</b><span>Promosi produk lokal</span></div><div><b>02</b><span>Akses informasi lebih mudah</span></div><div><b>03</b><span>Terhubung langsung dengan UMKM</span></div></div></div></section>
+  <section class="contact" id="kontak"><div><span class="eyebrow">BERSAMA MEMAJUKAN UMKM</span><h2>Punya produk unggulan<br>yang ingin ditampilkan?</h2><p>Daftarkan produk UMKM Anda untuk menjadi bagian dari etalase digital Kepulauan Meranti.</p></div><a class="button button-light" href="mailto:umkm@example.com?subject=Informasi%20E-Katalog%20UMKM">Hubungi Pengelola ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#beranda"><span class="brand-mark">M</span><span><b>MERANTI</b><small>ETALASE UMKM</small></span></a><p>© <span id="year"></span> E-Katalog UMKM Kepulauan Meranti. Media promosi produk lokal.</p><a href="#beranda">Kembali ke atas ↑</a></footer>
+<dialog id="productDialog"><button class="dialog-close" id="dialogClose" aria-label="Tutup">×</button><div id="dialogContent"></div></dialog>
+<script src="products.js"></script><script src="script.js"></script>
+</body></html>
